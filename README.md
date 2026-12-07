@@ -1,3 +1,7 @@
+<p><strong>Personal fork of Nanoclaw, with fixes and customizations</strong></p>
+
+---
+
 <p align="center">
   <img src="assets/nanoclaw-logo.png" alt="NanoClaw" width="400">
 </p>
